@@ -1,7 +1,17 @@
 {
-  "updated": "2026-11-27T22:40:08Z",
+  "updated": "2026-12-01T04:39:11Z",
   "feed": "https://fairways-side-bets-feed-blaze-logic.vercel.app/feed.xml",
   "episodes": [
+    {
+      "id": "ep-9871ec08-6106-48f6-bd90-2155f6260422",
+      "title": "Fairways & Side Bets — Weekend Golf Rundown — November 30, 2026",
+      "pubDate": "2026-11-30",
+      "pubDateDisplay": "November 30, 2026",
+      "audioUrl": "audio/ep-9871ec08-6106-48f6-bd90-2155f6260422.mp3",
+      "duration": "284",
+      "durationDisplay": "4:44",
+      "description": "Alex and Jordan recap the weekend: Nicolai von Dellingshausen wins the Australian PGA in Sydney, the first German to lift the Joe Kirkwood Cup, and Jackson Koivun takes the Skins Game in Florida with one shot worth two m…"
+    },
     {
       "id": "ep-480b3275-ad78-4431-974b-847ce5948b72",
       "title": "Fairways & Side Bets — Weekend Tee Box — November 27, 2026",
@@ -31,16 +41,6 @@
       "duration": "294",
       "durationDisplay": "4:54",
       "description": "Alex and Jordan recap Jeeno Thitikul's historic three-peat and four million dollar win at the CME Group Tour Championship in Naples, then look ahead to Monday's final round at the RSM Classic in Sea Island, where the Fed…"
-    },
-    {
-      "id": "ep-9434fbbb-83ad-479a-8f4b-ddb436906e9a",
-      "title": "Fairways & Side Bets — Weekend Tee Box — November 20, 2026",
-      "pubDate": "2026-11-20",
-      "pubDateDisplay": "November 20, 2026",
-      "audioUrl": "audio/ep-9434fbbb-83ad-479a-8f4b-ddb436906e9a.mp3",
-      "duration": "274",
-      "durationDisplay": "4:34",
-      "description": "Alex and Jordan preview a weekend with two season finales at once: the FedExCup Fall card fight at the RSM Classic in Sea Island and Jeeno Thitikul's three-peat chase at the CME Group Tour Championship in Naples — plus B…"
     }
   ]
 }
