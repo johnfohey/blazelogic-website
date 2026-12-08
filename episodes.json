@@ -1,7 +1,17 @@
 {
-  "updated": "2026-12-04T21:58:49Z",
+  "updated": "2026-12-08T03:29:39Z",
   "feed": "https://fairways-side-bets-feed-blaze-logic.vercel.app/feed.xml",
   "episodes": [
+    {
+      "id": "ep-f1bbdaf4-d4da-4d69-a999-06130589a267",
+      "title": "Fairways & Side Bets — Weekend Golf Rundown — December 7, 2026",
+      "pubDate": "2026-12-07",
+      "pubDateDisplay": "December 7, 2026",
+      "audioUrl": "audio/ep-f1bbdaf4-d4da-4d69-a999-06130589a267.mp3",
+      "duration": "318",
+      "durationDisplay": "5:18",
+      "description": "Alex and Jordan recap a wild golf weekend: Joaquín Niemann beats Ryo Hisatsune in an Australian Open playoff at Kingston Heath, David Puig holds off Justin Rose at the Nedbank, and Scottie Scheffler claims his third Hero…"
+    },
     {
       "id": "ep-4b972de8-705e-4f23-9838-f629cd418b03",
       "title": "Fairways & Side Bets — Weekend Tee Box — December 4, 2026",
@@ -31,16 +41,6 @@
       "duration": "284",
       "durationDisplay": "4:44",
       "description": "Alex and Jordan recap the weekend: Nicolai von Dellingshausen wins the Australian PGA in Sydney, the first German to lift the Joe Kirkwood Cup, and Jackson Koivun takes the Skins Game in Florida with one shot worth two m…"
-    },
-    {
-      "id": "ep-480b3275-ad78-4431-974b-847ce5948b72",
-      "title": "Fairways & Side Bets — Weekend Tee Box — November 27, 2026",
-      "pubDate": "2026-11-27",
-      "pubDateDisplay": "November 27, 2026",
-      "audioUrl": "audio/ep-480b3275-ad78-4431-974b-847ce5948b72.mp3",
-      "duration": "273",
-      "durationDisplay": "4:33",
-      "description": "Alex and Jordan preview the weekend from Sydney, where Nicolai von Dellingshausen leads the BMW Australian PGA Championship after a Friday albatross, plus a scramble format to try Saturday and a ten-second gear check bef…"
     }
   ]
 }
