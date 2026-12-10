@@ -1,7 +1,17 @@
 {
-  "updated": "2026-12-08T03:29:39Z",
+  "updated": "2026-12-10T05:00:30Z",
   "feed": "https://fairways-side-bets-feed-blaze-logic.vercel.app/feed.xml",
   "episodes": [
+    {
+      "id": "ep-03a3e190-3ece-44c7-a289-1d6bae2de6f5",
+      "title": "Fairways & Side Bets — Everyday Golfer / BlazeLogic — December 9, 2026",
+      "pubDate": "2026-12-09",
+      "pubDateDisplay": "December 9, 2026",
+      "audioUrl": "audio/ep-03a3e190-3ece-44c7-a289-1d6bae2de6f5.mp3",
+      "duration": "399",
+      "durationDisplay": "6:39",
+      "description": "Alex and Jordan explain winter rules: preferred lies only exist when your course switches them on, how they differ from cleaning the ball, and the one-placement rule every winter golfer should know. AI Generated"
+    },
     {
       "id": "ep-f1bbdaf4-d4da-4d69-a999-06130589a267",
       "title": "Fairways & Side Bets — Weekend Golf Rundown — December 7, 2026",
@@ -31,16 +41,6 @@
       "duration": "329",
       "durationDisplay": "5:29",
       "description": "Alex and Jordan explain Rule 16 free relief: casual water, ground under repair, and the plugged ball — and where your free drop actually is. AI Generated"
-    },
-    {
-      "id": "ep-9871ec08-6106-48f6-bd90-2155f6260422",
-      "title": "Fairways & Side Bets — Weekend Golf Rundown — November 30, 2026",
-      "pubDate": "2026-11-30",
-      "pubDateDisplay": "November 30, 2026",
-      "audioUrl": "audio/ep-9871ec08-6106-48f6-bd90-2155f6260422.mp3",
-      "duration": "284",
-      "durationDisplay": "4:44",
-      "description": "Alex and Jordan recap the weekend: Nicolai von Dellingshausen wins the Australian PGA in Sydney, the first German to lift the Joe Kirkwood Cup, and Jackson Koivun takes the Skins Game in Florida with one shot worth two m…"
     }
   ]
 }
