@@ -1,7 +1,17 @@
 {
-  "updated": "2026-12-10T05:00:30Z",
+  "updated": "2026-12-12T07:02:32Z",
   "feed": "https://fairways-side-bets-feed-blaze-logic.vercel.app/feed.xml",
   "episodes": [
+    {
+      "id": "ep-d70a9c3c-b84c-4f10-af69-af57af2ea7d1",
+      "title": "Fairways & Side Bets — Weekend Tee Box — December 11, 2026",
+      "pubDate": "2026-12-11",
+      "pubDateDisplay": "December 11, 2026",
+      "audioUrl": "audio/ep-d70a9c3c-b84c-4f10-af69-af57af2ea7d1.mp3",
+      "duration": "382",
+      "durationDisplay": "6:22",
+      "description": "Alex and Jordan preview the Grant Thornton Invitational three-format weekend in Naples, Peter Finch’s DP World Tour debut in Mauritius, an alternate-shot format to try Saturday, and a cold-weather golf ball tip. AI Gener…"
+    },
     {
       "id": "ep-03a3e190-3ece-44c7-a289-1d6bae2de6f5",
       "title": "Fairways & Side Bets — Everyday Golfer / BlazeLogic — December 9, 2026",
@@ -31,16 +41,6 @@
       "duration": "314",
       "durationDisplay": "5:14",
       "description": "Alex and Jordan preview the weekend: Rory McIlroy chases from six back at the Australian Open, debutants lead the Nedbank at Sun City, plus best ball for your Saturday round and a five-second gear tip that saves spin. AI…"
-    },
-    {
-      "id": "ep-951171a1-24ed-4521-bc09-3c8af72361fa",
-      "title": "Fairways & Side Bets — Everyday Golfer / BlazeLogic — December 2, 2026",
-      "pubDate": "2026-12-02",
-      "pubDateDisplay": "December 2, 2026",
-      "audioUrl": "audio/ep-951171a1-24ed-4521-bc09-3c8af72361fa.mp3",
-      "duration": "329",
-      "durationDisplay": "5:29",
-      "description": "Alex and Jordan explain Rule 16 free relief: casual water, ground under repair, and the plugged ball — and where your free drop actually is. AI Generated"
     }
   ]
 }
