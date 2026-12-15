@@ -1,7 +1,17 @@
 {
-  "updated": "2026-12-12T07:02:32Z",
+  "updated": "2026-12-15T11:22:58Z",
   "feed": "https://fairways-side-bets-feed-blaze-logic.vercel.app/feed.xml",
   "episodes": [
+    {
+      "id": "ep-2a727c64-660b-4277-80f0-717bba9f1c85",
+      "title": "Fairways & Side Bets — Weekend Golf Rundown — December 14, 2026",
+      "pubDate": "2026-12-14",
+      "pubDateDisplay": "December 14, 2026",
+      "audioUrl": "audio/ep-2a727c64-660b-4277-80f0-717bba9f1c85.mp3",
+      "duration": "468",
+      "durationDisplay": "7:48",
+      "description": "Woad and Fitzpatrick close out Naples with five birdies in six holes, Julien Sale eagles the last to win in Mauritius, and five players earn PGA Tour cards at Q-School. Hosted by Alex and Jordan. AI Generated"
+    },
     {
       "id": "ep-d70a9c3c-b84c-4f10-af69-af57af2ea7d1",
       "title": "Fairways & Side Bets — Weekend Tee Box — December 11, 2026",
@@ -31,16 +41,6 @@
       "duration": "318",
       "durationDisplay": "5:18",
       "description": "Alex and Jordan recap a wild golf weekend: Joaquín Niemann beats Ryo Hisatsune in an Australian Open playoff at Kingston Heath, David Puig holds off Justin Rose at the Nedbank, and Scottie Scheffler claims his third Hero…"
-    },
-    {
-      "id": "ep-4b972de8-705e-4f23-9838-f629cd418b03",
-      "title": "Fairways & Side Bets — Weekend Tee Box — December 4, 2026",
-      "pubDate": "2026-12-04",
-      "pubDateDisplay": "December 4, 2026",
-      "audioUrl": "audio/ep-4b972de8-705e-4f23-9838-f629cd418b03.mp3",
-      "duration": "314",
-      "durationDisplay": "5:14",
-      "description": "Alex and Jordan preview the weekend: Rory McIlroy chases from six back at the Australian Open, debutants lead the Nedbank at Sun City, plus best ball for your Saturday round and a five-second gear tip that saves spin. AI…"
     }
   ]
 }
