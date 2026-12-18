@@ -1,7 +1,17 @@
 {
-  "updated": "2026-12-16T22:10:39Z",
+  "updated": "2026-12-18T18:50:51Z",
   "feed": "https://fairways-side-bets-feed-blaze-logic.vercel.app/feed.xml",
   "episodes": [
+    {
+      "id": "ep-807235b9-1680-4998-9d6f-66f10ca7f561",
+      "title": "Fairways & Side Bets — Weekend Tee Box — December 18, 2026",
+      "pubDate": "2026-12-18",
+      "pubDateDisplay": "December 18, 2026",
+      "audioUrl": "audio/ep-807235b9-1680-4998-9d6f-66f10ca7f561.mp3",
+      "duration": "415",
+      "durationDisplay": "6:55",
+      "description": "Alex and Jordan preview the PNC Championship family teams in Orlando, explain the scramble format to try Saturday, and share a grip check before the new season. AI Generated"
+    },
     {
       "id": "ep-0603b301-5f26-4d32-a04f-bca52884d9b4",
       "title": "Fairways & Side Bets — Everyday Golfer / BlazeLogic — December 16, 2026",
@@ -31,16 +41,6 @@
       "duration": "382",
       "durationDisplay": "6:22",
       "description": "Alex and Jordan preview the Grant Thornton Invitational three-format weekend in Naples, Peter Finch’s DP World Tour debut in Mauritius, an alternate-shot format to try Saturday, and a cold-weather golf ball tip. AI Gener…"
-    },
-    {
-      "id": "ep-03a3e190-3ece-44c7-a289-1d6bae2de6f5",
-      "title": "Fairways & Side Bets — Everyday Golfer / BlazeLogic — December 9, 2026",
-      "pubDate": "2026-12-09",
-      "pubDateDisplay": "December 9, 2026",
-      "audioUrl": "audio/ep-03a3e190-3ece-44c7-a289-1d6bae2de6f5.mp3",
-      "duration": "399",
-      "durationDisplay": "6:39",
-      "description": "Alex and Jordan explain winter rules: preferred lies only exist when your course switches them on, how they differ from cleaning the ball, and the one-placement rule every winter golfer should know. AI Generated"
     }
   ]
 }
